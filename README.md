@@ -2,7 +2,7 @@
 
 > **Website Institucional Premium & Catálogo Dinâmico de Trajes Finos**  
 > Desenvolvido para a tradicional **Casa Sposi Alfaiataria** (Indaiatuba/SP), combinando elegância artesanal, mais de 40 anos de tradição em alfaiataria sob medida e alta tecnologia web.
-
+site postado em: https://sites.google.com/view/casa-sposi
 ---
 
 ## 📸 Demonstração das Funcionalidades
