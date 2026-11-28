@@ -1,8 +1,8 @@
 # 👑 Casa Sposi — Alfaiataria & Aluguel de Trajes Masculinos
 
 > **Website Institucional Premium & Catálogo Dinâmico de Trajes Finos**  
-> Desenvolvido para a tradicional **Casa Sposi Alfaiataria** (Indaiatuba/SP), combinando elegância artesanal, mais de 40 anos de tradição em alfaiataria sob medida e alta tecnologia web.
-site postado em: https://sites.google.com/view/casa-sposi
+> Desenvolvido para a tradicional **Casa Sposi Alfaiataria** (Sorocaba/SP), combinando elegância artesanal, mais de 40 anos de tradição em alfaiataria sob medida e alta tecnologia web.  
+> 🌐 **Site oficial:** [https://sites.google.com/view/casa-sposi](https://sites.google.com/view/casa-sposi)
 ---
 
 ## 📸 Demonstração das Funcionalidades
@@ -14,7 +14,7 @@ site postado em: https://sites.google.com/view/casa-sposi
 - **✂️ Galeria "Nossa Alfaiataria"**: Exposição visual em grade 3x3 detalhando o processo artesanal de confecção de ternos com modal **Lightbox Fullscreen** para ampliação em alta resolução ao clicar.
 - **💎 Seção "Nosso Diferencial"**: Cartão em *Glassmorphism* com bordas douradas apresentando os pilares de atendimento personalizado e ajuste manual minucioso sem custo adicional.
 - **🌟 Avaliações Reais de Clientes**: Grade responsiva de depoimentos 5 estrelas integrados à experiência de satisfação dos noivos e formandos.
-- **📍 Localização & Contato (Indaiatuba/SP)**: Bloco completo com mapa interativo do Google Maps apontando para a *Rua 5 de Julho, 897 - Centro*, integração direta com WhatsApp e horário de atendimento.
+- **📍 Localização & Contato (Sorocaba/SP)**: Bloco completo com mapa interativo do Google Maps apontando para a *Av. Roberto Simonsen, 78 - Jd. Santa Rosália*, integração direta com WhatsApp e horário de atendimento.
 - **📱 100% Responsivo & Mobile First**: Adaptado para uma navegação perfeita em smartphones, tablets e computadores.
 
 ---

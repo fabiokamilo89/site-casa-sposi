@@ -79,4 +79,4 @@ O site foi estruturado especificamente para a organização das pastas criada:
 ## 📍 Endereço & Mapa
 
 O mapa interativo no rodapé aponta diretamente para o endereço:
-`Rua 5 de Julho, 897 – Centro, Indaiatuba - SP (CEP: 13330-220)` com o botão **Como Chegar** configurado para abrir diretamente no aplicativo de GPS do celular do cliente.
+`Av. Roberto Simonsen, 78 – Jd. Santa Rosália, Sorocaba - SP (CEP: 18090-000)` com o botão **Como Chegar** configurado para abrir diretamente no aplicativo de GPS do celular do cliente.
